@@ -96,16 +96,16 @@
       }
     },
     {
-      "version": "1.2.30",
+      "version": "1.2.36",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "eego_a4",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-EEGO-A4-1.2.30.bin",
-      "bytes": 5477856,
-      "sha256": "fb95094db32fe8b9d2ea81bd5eaa6f6a0363cdf07a58063a041946f4a28c1a98",
+      "file": "firmware/RickyOS-EEGO-A4-1.2.36.bin",
+      "bytes": 5574096,
+      "sha256": "409d6a757e9e137a71aee2a8f1ceb7d01165f4af7c31528c2977a30c138cb84c",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
@@ -136,11 +136,11 @@
         ]
       },
       "notes": [
-        "同步新版阅读功能，支持 EPUB 注解、细调段距、竖排、划线和离线查词。",
-        "界面支持繁体中文和独立字号，新增 4 位或 6 位锁屏密码。",
-        "应用页改为 3×3，图库改为 3×2，控制中心按钮更紧凑。",
-        "优化 A4 大字号设置与壁纸布局，支持 WebP 图片。",
-        "纠正充电状态判定，过滤异常电量读数。"
+        "新增 USB 磁盘模式，连接电脑即可管理 SD 卡。",
+        "微信读书书架一屏九本，本地书库一屏六本，优化封面和存储页布局。",
+        "顶部键短按默认待机，可在按键设置中切换为返回。",
+        "阅读全刷按设定页数执行，改善部分 A4 的 SD 卡兼容性。",
+        "同步新版阅读批注、壁纸轮播和玻璃封腰。"
       ]
     },
     {
