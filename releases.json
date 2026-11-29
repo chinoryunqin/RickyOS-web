@@ -103,9 +103,9 @@
       "board": "eego_a4",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-EEGO-A4-1.2.36.bin",
-      "bytes": 5574096,
-      "sha256": "409d6a757e9e137a71aee2a8f1ceb7d01165f4af7c31528c2977a30c138cb84c",
+      "file": "firmware/RickyOS-EEGO-A4-1.2.36-aa-b1ccc08b.bin",
+      "bytes": 5574208,
+      "sha256": "b1ccc08be31aaa6a7363abfc5a168c386ed63c816e3708e8a6352e43f90e8561",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
