@@ -3,16 +3,16 @@
   "product": "RickyOS",
   "releases": [
     {
-      "version": "1.2.38",
+      "version": "1.2.39",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "readpico",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-1.2.38.bin",
-      "bytes": 5461584,
-      "sha256": "7b2782a21dc1165ec15e7734159f1898c4ef8b5876bedf06a054a125a2ea1c45",
+      "file": "firmware/RickyOS-1.2.39.bin",
+      "bytes": 5568192,
+      "sha256": "e1c2be150a33a38c4b7227c7285a3e818a3d24258f5f1e2ce8dec3a947dc41a7",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
@@ -45,9 +45,7 @@
         ]
       },
       "notes": [
-        "阅读进度条贴近屏幕底边并略微加厚，收紧底栏留白。",
-        "修复部分书籍章节总页数在排版时反复变化的问题。",
-        "修复摘录空格丢失，改进划线导出。"
+        "修复了一些问题"
       ]
     },
     {

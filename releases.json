@@ -3,16 +3,16 @@
   "product": "RickyOS",
   "releases": [
     {
-      "version": "1.2.39",
+      "version": "1.2.40",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "readpico",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-1.2.39.bin",
-      "bytes": 5568192,
-      "sha256": "e1c2be150a33a38c4b7227c7285a3e818a3d24258f5f1e2ce8dec3a947dc41a7",
+      "file": "firmware/RickyOS-1.2.40.bin",
+      "bytes": 5568336,
+      "sha256": "918526454259470107f3e86131602db0a474602965d7d1577fb683f7e2c41c3b",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
@@ -45,7 +45,7 @@
         ]
       },
       "notes": [
-        "修复了一些问题"
+        "修复按返回键或选择「返回主页」退出阅读时进度丢失的问题。"
       ]
     },
     {
