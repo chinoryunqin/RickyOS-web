@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "product": "RickyOS",
+  "board": "jianshu_y1",
+  "channel": "stable",
+  "status": "update_available",
+  "version": "1.2.37",
+  "file": "firmware/RickyOS-1.2.37-JianShu-Y1.bin",
+  "bytes": 6100864,
+  "sha256": "f9ff9dc3320f959e550e55a63b346d5809a5651136ff6d3cc25eb9bc22666325",
+  "approved": true,
+  "hardwareAccepted": true,
+  "chipId": 9,
+  "flashBytes": 16777216
+}
