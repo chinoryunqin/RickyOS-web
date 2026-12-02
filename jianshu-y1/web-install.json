@@ -1,0 +1,13 @@
+{
+  "board": "jianshu_y1",
+  "version": "1.2.37",
+  "approved": true,
+  "hardwareAccepted": true,
+  "chipId": 9,
+  "flashBytes": 16777216,
+  "file": "firmware/RickyOS-1.2.37-JianShu-Y1.bin",
+  "bytes": 6100864,
+  "sha256": "f9ff9dc3320f959e550e55a63b346d5809a5651136ff6d3cc25eb9bc22666325",
+  "mode": "app-upgrade",
+  "appHeaderSha256": "b63950b41174ffac1dc494909228c9c6d4a3ef1ecb95b4f76921c631b440175c"
+}
