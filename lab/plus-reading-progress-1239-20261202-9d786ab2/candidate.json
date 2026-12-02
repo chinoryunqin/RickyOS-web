@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "product": "RickyOS",
+  "channel": "test",
+  "approved": false,
+  "hardwareAccepted": false,
+  "board": "metalio-plus-s31",
+  "chipId": 32,
+  "flashBytes": 16777216,
+  "version": "1.2.39",
+  "build": "plus-reading-progress-1239-20261202-9d786ab2",
+  "file": "firmware/RickyOS-Plus-1.2.39-reading-progress-test.bin",
+  "bytes": 5975632,
+  "sha256": "9d786ab2199408d0b4408f05468f3b46236d539c31a9f2e044163272a4e6ff8b",
+  "compatibleAppElfSha256": [
+    "6aede45ee637d6ac53dc76a94e789864c70e7dd9cdfc2faea47b7e51fd29eb3e",
+    "1bcbda5e8f160b6dcc7a14f4c2fb65ebdc48eab8be9319ddea2edcf58c9043ca"
+  ]
+}
