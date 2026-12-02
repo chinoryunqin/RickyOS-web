@@ -72,7 +72,7 @@
         "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
       },
       "notes": [
-        "修复退出阅读后阅读进度未保存的问题"
+        "修复按返回键或选择「返回主页」退出阅读时进度丢失的问题。"
       ],
       "pdfAssets": {
         "offset": 13172736,
