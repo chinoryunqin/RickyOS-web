@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="简书 Y1 的 RickyOS 在线更新和 SD 卡固件下载。">
+  <title>简书 Y1 · RickyOS 更新</title>
+  <link rel="stylesheet" href="../assets/site-CdhnMJ6Q.css">
+  <style>
+    .y1-header .b-header-inner { gap: 12px; }
+    .y1-header .b-studio { display: inline; white-space: nowrap; }
+    .y1-updates { display: grid; gap: 14px; padding-bottom: 32px; }
+    .y1-updates .b-device { display: block; }
+    .y1-updates h2 { margin: 0 0 8px; font-size: 16px; }
+    .y1-updates p { margin: 0 0 10px; }
+    #release-status { color: #58616e; font-size: 12px; }
+    #firmware-download { color: #2266db; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 420px) {
+      .y1-header .b-brand span { display: none; }
+    }
+  </style>
+  <script type="module" src="./update.js"></script>
+</head>
+<body class="concept-b">
+  <header class="b-header y1-header">
+    <div class="b-header-inner">
+      <a class="b-brand" href="../"><b class="b-word">RICKY AI STUDIO</b><span>RickyOS</span></a>
+      <a class="b-studio" href="../install.html">返回安装工作台</a>
+    </div>
+  </header>
+  <main class="b-main">
+    <div class="b-title">
+      <div><p class="minor">RickyOS 更新</p><h1>简书 Y1</h1><p>适用于已安装 RickyOS 的简书 Y1 V1.2。</p></div>
+    </div>
+    <div class="y1-updates">
+      <section class="b-device" aria-labelledby="online-title">
+        <h2 id="online-title">设备内在线更新</h2>
+        <p>在 Y1 上打开「设置 → 系统 → RickyOS 更新」，连接 Wi-Fi 并检查更新。</p>
+      </section>
+      <section class="b-device" aria-labelledby="sd-title">
+        <h2 id="sd-title">SD 卡固件更新</h2>
+        <p>下载固件并复制到 SD 卡，在 Y1 上打开「设置 → 系统 → SD 卡固件更新」，选择下载的 BIN 文件。</p>
+        <p id="release-status" role="status">正在读取固件版本</p>
+        <p><a id="firmware-download" download hidden>下载简书 Y1 固件 ↓</a></p>
+        <noscript><p>请启用 JavaScript 以读取当前固件下载链接。</p></noscript>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
