@@ -89,16 +89,16 @@
       }
     },
     {
-      "version": "1.2.41",
+      "version": "1.2.42",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "eego_a4",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-EEGO-A4-1.2.41.bin",
-      "bytes": 5692784,
-      "sha256": "3b90daeadcb1e7a46f1688ffc447ae9d119eb15c33ab84c8d9eb211e009f0b01",
+      "file": "firmware/RickyOS-EEGO-A4-1.2.42.bin",
+      "bytes": 5692832,
+      "sha256": "bfaf1f11c208b1bdd4b3ed278cc9ec2eebc9e01aab916aa56197d1c64747e43d",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
@@ -129,11 +129,7 @@
         ]
       },
       "notes": [
-        "目录支持折叠，统一章节标题字号。",
-        "阅读状态栏与设置预览一致，统一电池样式。",
-        "控制中心仅显示一个时钟。",
-        "退出阅读时保存最后显示的页，稳定章节页数，支持导出高亮。",
-        "新增待机 15 分钟后自动关机，改善待机摘录的英文空格和标点。"
+        "修复拔掉 USB 后设备停止响应的问题。"
       ]
     },
     {
