@@ -4,25 +4,25 @@
   "releases": [
     {
       "board": "e39p1",
-      "version": "1.2.37",
+      "version": "1.2.38",
       "approved": true,
       "mode": "ota-slot",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-E39P1-3.98-1.2.37.bin",
-      "bytes": 6540432,
-      "sha256": "0a6f684da9e33daa3ae6a6f10e09be6bf2ccfed6335c63fbb3dad215746cb7a3"
+      "file": "firmware/RickyOS-E39P1-3.98-1.2.38.bin",
+      "bytes": 6540736,
+      "sha256": "0f2c623f52605c038d236bcdbd3f78afdc9935c7d654ca57e530d09b26548424"
     },
     {
       "board": "e39p1_42",
-      "version": "1.2.37",
+      "version": "1.2.38",
       "approved": true,
       "mode": "ota-slot",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-E39P1-4.2-1.2.37.bin",
-      "bytes": 6540272,
-      "sha256": "6353dadb7601d7605036edbce5a317c901a98168f2b553ede91d3abbbba8e0af"
+      "file": "firmware/RickyOS-E39P1-4.2-1.2.38.bin",
+      "bytes": 6540592,
+      "sha256": "518532ef6b2926744cc1e4971a64356414a5030d9091843b7ed96cfc7beafafd"
     }
   ]
 }
