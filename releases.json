@@ -89,16 +89,16 @@
       }
     },
     {
-      "version": "1.2.42",
+      "version": "1.2.43",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "eego_a4",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-EEGO-A4-1.2.42.bin",
-      "bytes": 5692832,
-      "sha256": "bfaf1f11c208b1bdd4b3ed278cc9ec2eebc9e01aab916aa56197d1c64747e43d",
+      "file": "firmware/RickyOS-EEGO-A4-1.2.43.bin",
+      "bytes": 5692816,
+      "sha256": "6658b5b79b7346035d0a282bb5bc38770df254e3945fb076df35d0fd1a64b08e",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
@@ -129,7 +129,7 @@
         ]
       },
       "notes": [
-        "修复拔掉 USB 后设备停止响应的问题。"
+        "修复待机时误触底部主页键会退出待机的问题。"
       ]
     },
     {
