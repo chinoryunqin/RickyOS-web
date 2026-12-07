@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "product": "RickyOS",
+  "releases": [
+    {
+      "version": "1.2.42",
+      "approved": true,
+      "hardwareAccepted": true,
+      "mode": "plus-install",
+      "board": "metalio-plus-s31",
+      "chipId": 32,
+      "flashBytes": 16777216,
+      "file": "firmware/RickyOS-Plus-1.2.42.bin",
+      "bytes": 6020256,
+      "sha256": "21e0d33fb488ff4b88c94635b7aa671dbc6ee7f2730bbcf4ca4517e9589d987f",
+      "bootloader": {
+        "offset": 8192,
+        "file": "firmware/RickyOS-Plus-1.2.3-bootloader.bin",
+        "bytes": 19600,
+        "sha256": "16d6f3f762fc736632a78eab6105f8c5eb167cefec9ca1967b89ecca50457a60"
+      },
+      "partitions": {
+        "offset": 32768,
+        "file": "firmware/RickyOS-Plus-1.2.3-partitions.bin",
+        "bytes": 3072,
+        "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
+      },
+      "notes": [
+        "测试 OTA 起点。安装后连接已保存的 Wi-Fi，设备会自动升级。"
+      ],
+      "pdfAssets": {
+        "offset": 13172736,
+        "file": "firmware/RickyOS-Plus-1.2.42-pdf-assets.bin",
+        "bytes": 2622214,
+        "sha256": "6c0bc252102b1dd8151451532e849f4a4cee573547fd0c942f3a611ff9a6a321"
+      },
+      "pdfDownload": {
+        "file": "firmware/RickyOS-Plus-1.2.42-pdf-only.bin",
+        "bytes": 1449062,
+        "sha256": "6334f96e860b3f9de77f36061dd0d2acd6463af6b9873cf51a12ec33b9727c16"
+      }
+    }
+  ]
+}
