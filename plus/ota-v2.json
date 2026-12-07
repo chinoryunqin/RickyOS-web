@@ -3,5 +3,16 @@
   "product": "RickyOS",
   "board": "metalio-plus-s31",
   "channel": "stable",
-  "status": "no_update"
+  "status": "update_available",
+  "version": "1.3.0",
+  "file": "firmware/RickyOS-Plus-1.3.0.bin",
+  "bytes": 6514880,
+  "sha256": "326ae8351f21299ab81cc1208b51875ab1ecb3a3ded424855bf0588839c81754",
+  "approved": true,
+  "hardwareAccepted": true,
+  "chipId": 32,
+  "flashBytes": 16777216,
+  "resourceFile": "firmware/RickyOS-Plus-1.3.0-pdf-assets-6c0bc252102b.bin",
+  "resourceBytes": 2622214,
+  "resourceSha256": "6c0bc252102b1dd8151451532e849f4a4cee573547fd0c942f3a611ff9a6a321"
 }
