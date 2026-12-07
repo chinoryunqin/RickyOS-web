@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "product": "RickyOS",
+  "board": "metalio-plus-s31",
+  "channel": "stable",
+  "status": "no_update"
+}
