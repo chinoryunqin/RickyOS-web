@@ -19,6 +19,15 @@ RickyOS 是第三方固件，并非 MindReset 官方固件。
 
 ## 发布与许可
 
+### Plus 补充字库候选
+
+本分支可在本地 HTTP 预览。`assets/plus-system-font.mjs` 负责验证字库清单和文件，
+写入 SD 卡的 `/.crosspoint/system-fonts.rkfont` 后回读校验。安装程序在固件校验通过后、
+重启设备前执行这一步。取消选择 SD 卡或字库写入失败时，设备开机仍可提供下载。
+
+`plus/system-font.json`、字库文件及其许可随分支提供。当前正式 Plus 固件清单仍指向 1.2.41。
+候选入口只有在选中的 Plus 发行条目含 `systemFont` 字段时才启用。
+
 GitHub Pages 仅发布 `gh-pages` 分支的根目录。网站更新须保持完整资源包，
 不得单独上传 HTML，也不得将固件开发候选混入网站。
 公开网站内容包括 HTML、浏览器 JS/CSS、品牌展示素材及许可文本。
