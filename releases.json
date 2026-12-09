@@ -3,16 +3,16 @@
   "product": "RickyOS",
   "releases": [
     {
-      "version": "1.2.41",
+      "version": "1.2.42",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "readpico",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-1.2.41.bin",
-      "bytes": 5569072,
-      "sha256": "50b50f1524cd3832927008bb4202dcd36d73b960fe1628c78e9895392941040f",
+      "file": "firmware/RickyOS-1.2.42.bin",
+      "bytes": 5618848,
+      "sha256": "37627239edf953787aa3f1cc6c43bb0ea1454695d701214f8044be5a82128f99",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
@@ -45,8 +45,7 @@
         ]
       },
       "notes": [
-        "待机后自动关机新增 15 分钟选项。",
-        "修复了一些问题。"
+        "新增越南语界面，可在语言设置中选择「Tiếng Việt」。"
       ]
     },
     {

@@ -3,16 +3,16 @@
   "product": "RickyOS",
   "releases": [
     {
-      "version": "1.2.40",
+      "version": "1.2.41",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "readpico",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-1.2.40.bin",
-      "bytes": 5568336,
-      "sha256": "918526454259470107f3e86131602db0a474602965d7d1577fb683f7e2c41c3b",
+      "file": "firmware/RickyOS-1.2.41.bin",
+      "bytes": 5569072,
+      "sha256": "50b50f1524cd3832927008bb4202dcd36d73b960fe1628c78e9895392941040f",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
@@ -45,7 +45,8 @@
         ]
       },
       "notes": [
-        "修复按返回键或选择「返回主页」退出阅读时进度丢失的问题。"
+        "待机后自动关机新增 15 分钟选项。",
+        "修复了一些问题。"
       ]
     },
     {
