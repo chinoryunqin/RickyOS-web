@@ -1,0 +1,58 @@
+.h-nav {
+  gap: clamp(10px, 1.65vw, 24px);
+}
+
+.h-nav a.site-language,
+.site-language {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 0 10px;
+  color: inherit;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-language:hover {
+  text-decoration: underline;
+}
+
+.site-language:focus-visible,
+.site-reddit:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.b-header-inner,
+.r-top {
+  gap: 12px;
+}
+
+.contact .contact-reddit {
+  margin-top: 14px;
+}
+
+@media (max-width: 740px) {
+  .h-nav a.site-reddit {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .h-header .wrap,
+  .r-top {
+    gap: 8px;
+  }
+
+  .site-language {
+    padding-inline: 8px;
+  }
+
+  .r-top .r-link {
+    font-size: 12px;
+  }
+}

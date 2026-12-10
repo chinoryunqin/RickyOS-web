@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head><base href="../">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>RickyOS · License and privacy</title>
+  <link rel="stylesheet" crossorigin href="./assets/site-CVFQDodW.css">
+<link rel="alternate" hreflang="zh-CN" href="https://rickyaistudio.com/licenses.html">
+<link rel="alternate" hreflang="en" href="https://rickyaistudio.com/en/licenses.html">
+<link rel="stylesheet" href="./assets/site-languages.css">
+</head>
+<body>
+<main class="wrap legal-page">
+<a href="./en/">← Back to home</a> · <a href="./en/install.html">Installer</a> · <a class="site-language" href="./licenses.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+<h1>License and privacy</h1>
+
+<h2>License</h2>
+<p>Starting with version 1.2.0, Ricky AI Studio provides RickyOS firmware free of charge for personal use. The source is no longer public. You may install, use, and update RickyOS on your own devices. Selling the firmware, redistributing modified versions, or using it commercially requires written permission. RickyOS is provided as is, without express or implied warranties.</p>
+<p>Version 1.1.x and earlier remain open source under the MIT license and are available at <a href="https://github.com/chinoryunqin/RickyOS">github.com/chinoryunqin/RickyOS</a>. Their license remains in effect.</p>
+
+<h2>Local processing and backups</h2>
+<p>The browser handles serial reads and checks firmware and backups locally. After a verified installation, it reports the device model, firmware version, operation type, and a random identifier to count the operation once. An over-the-air update sends the same fields after the new version starts and connects to the network. Serial data, serial numbers, and MAC addresses stay on your device. Downloaded backups may contain credentials. Store them securely and avoid sharing them publicly. Closing the page clears backups from browser memory. Reconnect and back up again before reinstalling.</p>
+<p>The hosting provider may log routine website visits. You can choose to save the operation log. The installer hides MAC addresses in serial logs. Check for sensitive information before sharing a log.</p>
+
+<h2>Third-party firmware and risks</h2>
+<p>RickyOS is third-party firmware from Ricky AI Studio. Manufacturer warranty coverage and risk-free recovery are not guaranteed. The installer leaves the SD card untouched, and a full flash backup excludes it. First installation changes partitions, replaces boot components, and clears factory internal files. Factory settings may be lost. Restoring a backup through the website is currently unsupported.</p>
+
+<h2>Open-source components</h2>
+<ul>
+<li><a href="https://github.com/0x1abin/crossmux">CrossMux</a>: MIT. Copyright Dave Allie, FreeInk, EEGO A4 Template Firmware contributors, and the CrossPoint Reader organization. RickyOS firmware is based on CrossMux and includes its license text.</li>
+<li><a href="https://github.com/vroland/epdiy">epdiy</a>: LGPL-3.0-or-later. RickyOS uses a modified version. The modified source will be made available separately.</li>
+<li>E0470 e-ink waveform table: Apache-2.0. Copyright MindReset.</li>
+<li><a href="https://github.com/rsms/inter">Inter</a>: SIL Open Font License 1.1. The standby clock uses numerals from Inter Display.</li>
+<li><a href="https://github.com/notofonts/noto-cjk">Noto Sans CJK SC</a>: SIL Open Font License 1.1. Supplies the system's built-in Chinese UI glyphs.</li>
+<li><a href="https://github.com/espressif/esptool-js">esptool-js 0.7.0</a>: Apache-2.0. Copyright Espressif Systems. Used for serial communication in the browser.</li>
+<li><a href="https://github.com/Daninet/hash-wasm">hash-wasm 4.12.0</a>: MIT. Copyright Dani Nagy. Used to verify MD5 and SHA-256 locally.</li>
+<li>Dependencies of esptool-js: pako (MIT / Zlib) and atob-lite (MIT). The Vite build tool and its dependencies are separate from the firmware.</li>
+</ul>
+<p>License texts for website dependencies are in <a href="./third-party-licenses.txt">third-party-licenses.txt</a>. Ricky AI Studio branding does not imply ownership of upstream trademarks.</p>
+</main>
+</body>
+</html>
