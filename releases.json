@@ -49,16 +49,16 @@
       ]
     },
     {
-      "version": "1.3.3",
+      "version": "1.3.4",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "plus-install",
       "board": "metalio-plus-s31",
       "chipId": 32,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-Plus-1.3.3.bin",
-      "bytes": 6502240,
-      "sha256": "f1102537aa8355028b8cd55b40f855ff393d573366e5375addd1a86ce41321c1",
+      "file": "firmware/RickyOS-Plus-1.3.4.bin",
+      "bytes": 6506608,
+      "sha256": "f183db600a7713251b808802ea96d9909fea4d74223cf0749cc014ece4b9d016",
       "bootloader": {
         "offset": 8192,
         "file": "firmware/RickyOS-Plus-1.2.3-bootloader.bin",
@@ -72,17 +72,17 @@
         "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
       },
       "notes": [
-        "优化应用商城加载。",
-        "修复应用商城兼容问题。"
+        "修复阅读翻页的刷屏参数，改善正文显示效果。",
+        "应用商城每页可显示更多应用，修复返回上一页时列表错位。"
       ],
       "pdfAssets": {
-        "file": "firmware/RickyOS-Plus-1.3.3-pdf-assets.bin",
+        "file": "firmware/RickyOS-Plus-1.3.4-pdf-assets.bin",
         "bytes": 2622214,
         "sha256": "6c0bc252102b1dd8151451532e849f4a4cee573547fd0c942f3a611ff9a6a321",
         "offset": 13172736
       },
       "pdfDownload": {
-        "file": "firmware/RickyOS-Plus-1.3.3-pdf-only.bin",
+        "file": "firmware/RickyOS-Plus-1.3.4-pdf-only.bin",
         "bytes": 1449062,
         "sha256": "6334f96e860b3f9de77f36061dd0d2acd6463af6b9873cf51a12ec33b9727c16"
       }
