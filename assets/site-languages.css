@@ -48,6 +48,10 @@
   min-height: 44px;
 }
 
+.whatsapp-card {
+  scroll-margin-top: 92px;
+}
+
 @media (max-width: 740px) {
   .h-nav a.site-reddit {
     display: none;
