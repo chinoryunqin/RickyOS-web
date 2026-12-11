@@ -190,35 +190,69 @@
 }
 
 .installer-support {
-  justify-content: flex-start;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  width: min(340px, 100%);
   max-width: 100%;
   margin: 0 0 22px;
 }
 
+.installer-support .support-quick-title {
+  grid-column: 1 / -1;
+  padding: 0;
+  text-align: left;
+}
+
 .support-quick-disclosure {
+  grid-column: 1 / -1;
+  grid-row: 2;
   min-width: 0;
+  text-align: left;
+}
+
+.installer-support > a {
+  grid-column: 2;
+  grid-row: 2;
+  justify-self: end;
+  z-index: 1;
 }
 
 .support-quick-disclosure summary {
-  display: list-item;
-  list-style-position: inside;
-  box-sizing: border-box;
   width: fit-content;
-  padding-block: 9px;
+  list-style: none;
   cursor: pointer;
+}
+
+.support-quick-disclosure summary::-webkit-details-marker {
+  display: none;
+}
+
+.support-quick-disclosure summary::after {
+  width: 6px;
+  height: 6px;
+  margin-inline-start: 8px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg) translateY(-2px);
+  content: "";
+}
+
+.support-quick-disclosure[open] summary::after {
+  transform: rotate(225deg) translateY(-1px);
 }
 
 .support-quick-disclosure .support-code {
   margin-top: 12px;
 }
 
+.support-quick-disclosure .support-code img {
+  width: min(100%, 200px);
+  margin: 0;
+}
+
 @media (max-width: 440px) {
   .support-quick-title {
     flex-basis: 100%;
     padding: 0;
-  }
-
-  .installer-support .support-quick-disclosure[open] {
-    flex-basis: 100%;
   }
 }
