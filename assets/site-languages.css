@@ -22,7 +22,8 @@
 }
 
 .site-language:focus-visible,
-.site-reddit:focus-visible {
+.site-reddit:focus-visible,
+.contact-links .pill:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }
@@ -32,8 +33,19 @@
   gap: 12px;
 }
 
-.contact .contact-reddit {
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
   margin-top: 14px;
+  padding-inline: 16px;
+}
+
+.contact-links .pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 @media (max-width: 740px) {
