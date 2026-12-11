@@ -49,16 +49,16 @@
       ]
     },
     {
-      "version": "1.3.4",
+      "version": "1.3.6",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "plus-install",
       "board": "metalio-plus-s31",
       "chipId": 32,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-Plus-1.3.4.bin",
-      "bytes": 6506608,
-      "sha256": "f183db600a7713251b808802ea96d9909fea4d74223cf0749cc014ece4b9d016",
+      "file": "firmware/RickyOS-Plus-1.3.6.bin",
+      "bytes": 6511520,
+      "sha256": "f79cfc6a7c3d296fa021d2e806edc309bea7424a48c54ba63fd80cf0feebe359",
       "bootloader": {
         "offset": 8192,
         "file": "firmware/RickyOS-Plus-1.2.3-bootloader.bin",
@@ -72,17 +72,22 @@
         "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
       },
       "notes": [
-        "修复阅读翻页的刷屏参数，改善正文显示效果。",
-        "应用商城每页可显示更多应用，修复返回上一页时列表错位。"
+        "新增 XTC、XTCH、XTCZ 阅读，支持封面、目录和续读。",
+        "修复古籍竖排重叠、日文假名、阅读线错位和竖排标点。",
+        "长章节名显示更完整，修复解锁后阅读背景丢失。",
+        "新增反色高亮、触屏翻页开关和三档 CPU 模式。",
+        "改善空闲蓝牙开启时的 Wi-Fi 连接，关机封面可沿用待机样式。",
+        "修复微信读书卡在「获取目录」、下载完成后打开旧书的问题。",
+        "升级后请到应用商城更新微信读书。缺图可重试或先打开。"
       ],
       "pdfAssets": {
-        "file": "firmware/RickyOS-Plus-1.3.4-pdf-assets.bin",
+        "file": "firmware/RickyOS-Plus-1.3.6-pdf-assets.bin",
         "bytes": 2622214,
         "sha256": "6c0bc252102b1dd8151451532e849f4a4cee573547fd0c942f3a611ff9a6a321",
         "offset": 13172736
       },
       "pdfDownload": {
-        "file": "firmware/RickyOS-Plus-1.3.4-pdf-only.bin",
+        "file": "firmware/RickyOS-Plus-1.3.6-pdf-only.bin",
         "bytes": 1449062,
         "sha256": "6334f96e860b3f9de77f36061dd0d2acd6463af6b9873cf51a12ec33b9727c16"
       }
