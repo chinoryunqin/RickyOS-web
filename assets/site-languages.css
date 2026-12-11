@@ -144,44 +144,81 @@
   outline-offset: 3px;
 }
 
-.links .support-entry {
+.support-quick {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  width: fit-content;
+  max-width: calc(100% - 32px);
+  margin: 20px auto 0;
+  padding: 8px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #f5f5f7;
+  color: #17181b;
+  font-size: 14px;
+}
+
+.support-quick-title {
+  align-self: flex-start;
+  padding: 10px 0;
   font-weight: 600;
 }
 
-.installer-support {
-  margin: 0 0 22px;
-}
-
-.installer-support summary {
-  display: list-item;
-  box-sizing: border-box;
-  width: fit-content;
-  min-height: 44px;
-  padding: 11px 16px;
+.support-quick-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 12px;
   border: 1px solid #c9d6ef;
   border-radius: 999px;
+  background: #fff;
   color: #1657c0;
-  cursor: pointer;
   font-weight: 600;
+  text-decoration: none;
 }
 
-.installer-support summary:focus-visible {
+.support-quick-action:hover {
+  background: #eef4ff;
+}
+
+.support-quick-action:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }
 
-.installer-support .support-options {
-  max-width: 750px;
-  margin-top: 14px;
+.installer-support {
+  justify-content: flex-start;
+  max-width: 100%;
+  margin: 0 0 22px;
 }
 
-.installer-support .support-option .pill {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 18px;
-  border-radius: 999px;
-  background: #1657c0;
-  color: #fff;
-  font-weight: 600;
+.support-quick-disclosure {
+  min-width: 0;
+}
+
+.support-quick-disclosure summary {
+  display: list-item;
+  list-style-position: inside;
+  box-sizing: border-box;
+  width: fit-content;
+  padding-block: 9px;
+  cursor: pointer;
+}
+
+.support-quick-disclosure .support-code {
+  margin-top: 12px;
+}
+
+@media (max-width: 440px) {
+  .support-quick-title {
+    flex-basis: 100%;
+    padding: 0;
+  }
+
+  .installer-support .support-quick-disclosure[open] {
+    flex-basis: 100%;
+  }
 }
