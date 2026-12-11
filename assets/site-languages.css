@@ -72,3 +72,116 @@
     font-size: 12px;
   }
 }
+
+.site-support {
+  max-width: 790px;
+  margin-inline: auto;
+  padding: 24px 20px 84px;
+  text-align: center;
+  scroll-margin-top: 92px;
+}
+
+.site-support h2 {
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 600;
+  letter-spacing: -.015em;
+}
+
+.support-intro {
+  margin: 12px auto 28px;
+  max-width: 32em;
+  color: var(--muted, #666b73);
+  font-size: 17px;
+}
+
+.support-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px;
+}
+
+.support-option {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 26px 20px;
+  border-radius: 22px;
+  background: var(--gray, #f5f5f7);
+  text-align: center;
+}
+
+.support-option h3 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.support-option p {
+  margin: 8px 0 18px;
+  color: var(--muted, #666b73);
+}
+
+.support-code {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  color: var(--link, #1657c0);
+}
+
+.support-code img {
+  display: block;
+  width: min(100%, 260px);
+  height: auto;
+  border-radius: 12px;
+}
+
+.support-code:hover span {
+  text-decoration: underline;
+}
+
+.support-option a:focus-visible {
+  outline: 2px solid var(--link, #1657c0);
+  outline-offset: 3px;
+}
+
+.links .support-entry {
+  font-weight: 600;
+}
+
+.installer-support {
+  margin: 0 0 22px;
+}
+
+.installer-support summary {
+  display: list-item;
+  box-sizing: border-box;
+  width: fit-content;
+  min-height: 44px;
+  padding: 11px 16px;
+  border: 1px solid #c9d6ef;
+  border-radius: 999px;
+  color: #1657c0;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.installer-support summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.installer-support .support-options {
+  max-width: 750px;
+  margin-top: 14px;
+}
+
+.installer-support .support-option .pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: #1657c0;
+  color: #fff;
+  font-weight: 600;
+}
