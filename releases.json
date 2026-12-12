@@ -94,16 +94,16 @@
       }
     },
     {
-      "version": "1.2.43",
+      "version": "1.2.44",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "eego_a4",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-EEGO-A4-1.2.43.bin",
-      "bytes": 5692816,
-      "sha256": "6658b5b79b7346035d0a282bb5bc38770df254e3945fb076df35d0fd1a64b08e",
+      "file": "firmware/RickyOS-EEGO-A4-1.2.44.bin",
+      "bytes": 5696304,
+      "sha256": "c19d41bf271c30ea4902aabf1595b547c6c45af6f3b738a9bb52bdb97070143c",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
@@ -134,7 +134,10 @@
         ]
       },
       "notes": [
-        "修复待机时误触底部主页键会退出待机的问题。"
+        "优化黑白页面的显示稳定性和文字墨色。",
+        "改善书内插图与关机壁纸的显示效果。",
+        "优化待机功耗和前光管理。",
+        "网页传书支持短时断线续传、分块校验和接收进度显示。"
       ]
     },
     {
