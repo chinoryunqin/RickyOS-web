@@ -141,22 +141,19 @@
       ]
     },
     {
-      "version": "1.2.41",
+      "version": "1.2.42",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "metalio_eink4",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-metalio-eink4-1.2.41.bin",
-      "bytes": 6018528,
-      "sha256": "cbd5800000415cb4376083e9e6c9f28c3ed5e602d988a23a680247c117e0c948",
+      "file": "firmware/RickyOS-metalio-eink4-1.2.42.bin",
+      "bytes": 6018912,
+      "sha256": "a05745fac7e7fe40329916f29adbcac737d0fe8eb533ed40b5429c67d70b8afa",
       "notes": [
-        "EPUB 多级目录可折叠，阅读页显示章节页码。",
-        "修复部分情况下退出阅读后，上次阅读位置未保存的问题。",
-        "划线支持导出为 Markdown，文件保存在 SD 卡的 exports 文件夹。",
-        "改善待机阅读摘录的英文空格和标点换行。",
-        "关机壁纸使用独立设置，新增待机 15 分钟后自动关机。"
+        "针对沿用待机壁纸时图片逐渐变灰的问题，调整关机刷新时序。",
+        "本版未经实机复测，关机壁纸的显示效果仍待确认。"
       ],
       "fullInstall": {
         "approved": true,

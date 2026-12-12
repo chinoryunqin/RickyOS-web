@@ -140,24 +140,22 @@
       ]
     },
     {
-      "version": "1.2.36",
+      "version": "1.2.41",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "metalio_eink4",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-metalio-eink4-1.2.36.bin",
-      "bytes": 6014992,
-      "sha256": "fd26feaee9ec944e1dc7cdab0c454f64b807d866fd898f5f9a50ec89880140d3",
+      "file": "firmware/RickyOS-metalio-eink4-1.2.41.bin",
+      "bytes": 6018528,
+      "sha256": "cbd5800000415cb4376083e9e6c9f28c3ed5e602d988a23a680247c117e0c948",
       "notes": [
-        "EPUB 支持横竖排切换、字距微调和标点压缩。",
-        "支持长按选词、离线查词和划线，修正竖排选词定位。",
-        "打开和收起弹注更平顺，修复部分 EPUB 注释跳转。",
-        "弹框和目录的选中项改为浅底黑字，阅读菜单更紧凑。",
-        "待机图片支持轮播，透明壁纸进出待机时减少残影。",
-        "关机可单独设置壁纸，支持适应、裁切和拉伸。",
-        "书库记住上次目录和排序，优化微信读书和网页传书。"
+        "EPUB 多级目录可折叠，阅读页显示章节页码。",
+        "修复部分情况下退出阅读后，上次阅读位置未保存的问题。",
+        "划线支持导出为 Markdown，文件保存在 SD 卡的 exports 文件夹。",
+        "改善待机阅读摘录的英文空格和标点换行。",
+        "关机壁纸使用独立设置，新增待机 15 分钟后自动关机。"
       ],
       "fullInstall": {
         "approved": true,
