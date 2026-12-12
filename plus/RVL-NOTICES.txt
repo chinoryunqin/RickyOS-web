@@ -1,0 +1,69 @@
+RickyOS Plus · 离线朗读资源 / Offline reading resources
+随 RVL 文件保留本说明。再次分发请一并提供来源、修改记录和许可链接。
+Keep this notice with the RVL files. No upstream endorsement is implied.
+These notices cover the three RVL files only. The DAT voices have their own LICENSE.txt.
+
+English and Vietnamese · lex-en.rvl (RVL1), lex-vi.rvl (RVL2)
+
+Word selection and index data adapted from wordfreq 3.1.1 by Robyn Speer and
+contributors. The adapted RVL datasets are distributed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+https://github.com/rspeer/wordfreq#license
+https://pypi.org/project/wordfreq/3.1.1/
+RickyOS changes include filtering and adding words, replacing spellings
+with hashed keys, and linking those keys to generated audio or sound units.
+No frequency values are included. The original code license is Apache 2.0.
+Synthetic audio was generated offline with eSpeak NG via espeakng-loader
+0.2.4, resampled and encoded for SD playback. The engine is not included.
+https://github.com/espeak-ng/espeak-ng
+https://github.com/espeak-ng/espeak-ng/blob/master/COPYING
+
+Acknowledgements for the wordfreq sources
+- Marc Brysbaert and colleagues, SUBTLEX-US, UK, CH, DE and NL.
+  SUBTLEX data are freely available at http://crr.ugent.be/programs-data/subtitle-frequencies
+- OpenSubtitles https://www.opensubtitles.org/ and OPUS OpenSubtitles 2018
+  https://opus.nlpl.eu/OpenSubtitles.php
+- Google Books Ngram Viewer https://books.google.com/ngrams and Google Books
+  Syntactic Ngrams http://commondatastorage.googleapis.com/books/syntactic-ngrams/index.html
+- University of Leeds Centre for Translation Studies, Leeds Internet Corpus
+  http://corpus.leeds.ac.uk/list.html
+- Wikipedia contributors https://www.wikipedia.org/ and ParaCrawl https://paracrawl.eu/
+
+Cantonese · lex-yue.rvl (RVL3)
+
+Recordings by 粵音資料集叢, sound/kt, CC BY 4.0.
+https://github.com/jyutnet/jyutnet-cantonese-syllables/tree/63cfcef984350adf691b4bef0a0c067f755d3993
+Recordings have been trimmed, time-compressed, gain-adjusted and encoded
+as 16 kHz IMA ADPCM. Pronunciations were selected and indexed from the
+ToJyutping 3.2.0 trie, derived from rime-cantonese by CanCLID and contributors.
+https://github.com/CanCLID/ToJyutping
+https://github.com/rime/rime-cantonese
+https://creativecommons.org/licenses/by/4.0/
+The adapted recording and pronunciation data are offered under CC BY 4.0.
+
+ToJyutping 3.2.0
+BSD 2-Clause License
+
+Copyright (c) 2024 Cantonese Computational Linguistics Infrastructure Development Workgroup
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
