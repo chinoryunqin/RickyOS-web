@@ -92,16 +92,16 @@
       }
     },
     {
-      "version": "1.2.30",
+      "version": "1.2.43",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "eego_a4",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-EEGO-A4-1.2.30.bin",
-      "bytes": 5477856,
-      "sha256": "fb95094db32fe8b9d2ea81bd5eaa6f6a0363cdf07a58063a041946f4a28c1a98",
+      "file": "firmware/RickyOS-EEGO-A4-1.2.43.bin",
+      "bytes": 5692816,
+      "sha256": "6658b5b79b7346035d0a282bb5bc38770df254e3945fb076df35d0fd1a64b08e",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
@@ -132,11 +132,7 @@
         ]
       },
       "notes": [
-        "同步新版阅读功能，支持 EPUB 注解、细调段距、竖排、划线和离线查词。",
-        "界面支持繁体中文和独立字号，新增 4 位或 6 位锁屏密码。",
-        "应用页改为 3×3，图库改为 3×2，控制中心按钮更紧凑。",
-        "优化 A4 大字号设置与壁纸布局，支持 WebP 图片。",
-        "纠正充电状态判定，过滤异常电量读数。"
+        "修复待机时误触底部主页键会退出待机的问题。"
       ]
     },
     {
