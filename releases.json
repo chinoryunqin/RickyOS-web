@@ -49,16 +49,16 @@
       ]
     },
     {
-      "version": "1.3.9",
+      "version": "1.3.10",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "plus-install",
       "board": "metalio-plus-s31",
       "chipId": 32,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-Plus-1.3.9.bin",
-      "bytes": 6541744,
-      "sha256": "5aa4fed04481cbd382eb23ddcb4abe0aa81bac92c9254a372b7eebc77261744a",
+      "file": "firmware/RickyOS-Plus-1.3.10.bin",
+      "bytes": 6543792,
+      "sha256": "42d2b6da86ea494fe90953b1992172c51a746d8bb1fd7a35deca6912463c6d4e",
       "bootloader": {
         "offset": 8192,
         "file": "firmware/RickyOS-Plus-1.2.3-bootloader.bin",
@@ -72,19 +72,17 @@
         "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
       },
       "notes": [
-        "改善部分 XTC、XTCZ 电子书打开或翻页时加载失败的问题。",
-        "减少数独卡住、无法退出的情况。",
-        "修复夜间模式下桌面壁纸和待机贴图不显示的问题。",
-        "关机画面选用默认或跟随待机时，直接关机也能显示透明贴图。"
+        "应用商城新增「汪喵乐团」，安装后即可离线弹钢琴。",
+        "支持双指弹奏、滑奏和大小三和弦，可切换音名与简谱。"
       ],
       "pdfAssets": {
-        "file": "firmware/RickyOS-Plus-1.3.9-pdf-assets.bin",
+        "file": "firmware/RickyOS-Plus-1.3.10-pdf-assets.bin",
         "bytes": 2622214,
         "sha256": "6c0bc252102b1dd8151451532e849f4a4cee573547fd0c942f3a611ff9a6a321",
         "offset": 13172736
       },
       "pdfDownload": {
-        "file": "firmware/RickyOS-Plus-1.3.9-pdf-only.bin",
+        "file": "firmware/RickyOS-Plus-1.3.10-pdf-only.bin",
         "bytes": 1449062,
         "sha256": "6334f96e860b3f9de77f36061dd0d2acd6463af6b9873cf51a12ec33b9727c16"
       }
