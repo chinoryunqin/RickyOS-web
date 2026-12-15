@@ -49,16 +49,16 @@
       ]
     },
     {
-      "version": "1.3.10",
+      "version": "1.3.11",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "plus-install",
       "board": "metalio-plus-s31",
       "chipId": 32,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-Plus-1.3.10.bin",
-      "bytes": 6543792,
-      "sha256": "42d2b6da86ea494fe90953b1992172c51a746d8bb1fd7a35deca6912463c6d4e",
+      "file": "firmware/RickyOS-Plus-1.3.11.bin",
+      "bytes": 6546672,
+      "sha256": "e83be23b6ff8416e07eb9e3e31f38d4ebf25f7511e25fdb3e7eed413da16eadc",
       "bootloader": {
         "offset": 8192,
         "file": "firmware/RickyOS-Plus-1.2.3-bootloader.bin",
@@ -72,17 +72,18 @@
         "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
       },
       "notes": [
-        "应用商城新增「汪喵乐团」，安装后即可离线弹钢琴。",
-        "支持双指弹奏、滑奏和大小三和弦，可切换音名与简谱。"
+        "汪喵乐团新增口琴、架子鼓、贝斯和吉他，请在应用商城更新。",
+        "改善连续扫弦后偶尔没有声音的问题。",
+        "系统更新下载失败会自动换源重试，仍失败时会显示原因。"
       ],
       "pdfAssets": {
-        "file": "firmware/RickyOS-Plus-1.3.10-pdf-assets.bin",
+        "file": "firmware/RickyOS-Plus-1.3.11-pdf-assets.bin",
         "bytes": 2622214,
         "sha256": "6c0bc252102b1dd8151451532e849f4a4cee573547fd0c942f3a611ff9a6a321",
         "offset": 13172736
       },
       "pdfDownload": {
-        "file": "firmware/RickyOS-Plus-1.3.10-pdf-only.bin",
+        "file": "firmware/RickyOS-Plus-1.3.11-pdf-only.bin",
         "bytes": 1449062,
         "sha256": "6334f96e860b3f9de77f36061dd0d2acd6463af6b9873cf51a12ec33b9727c16"
       }
