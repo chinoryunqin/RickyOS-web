@@ -89,16 +89,16 @@
       }
     },
     {
-      "version": "1.2.44",
+      "version": "1.2.45",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "eego_a4",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-EEGO-A4-1.2.44.bin",
-      "bytes": 5696304,
-      "sha256": "c19d41bf271c30ea4902aabf1595b547c6c45af6f3b738a9bb52bdb97070143c",
+      "file": "firmware/RickyOS-EEGO-A4-1.2.45.bin",
+      "bytes": 5704176,
+      "sha256": "72f2a85c99d18233749d338e7b09dbc2be3cc1f32b116b653d902b6aedb3fc0d",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
@@ -129,10 +129,10 @@
         ]
       },
       "notes": [
-        "优化黑白页面的显示稳定性和文字墨色。",
-        "改善书内插图与关机壁纸的显示效果。",
-        "优化待机功耗和前光管理。",
-        "网页传书支持短时断线续传、分块校验和接收进度显示。"
+        "优化阅读文字抗锯齿和翻页刷新，改善插图灰阶表现。",
+        "改善待机壁纸和关机图片的显示效果。",
+        "新增屏幕自动校准、手动校准和恢复默认。",
+        "优化 A4 与 A4 Pro 的电量显示和充电状态判断。"
       ]
     },
     {
