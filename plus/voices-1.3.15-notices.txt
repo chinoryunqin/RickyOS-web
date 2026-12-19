@@ -1,0 +1,718 @@
+RickyOS Plus 1.3.15 — Audio acknowledgements
+EchoPoint https://github.com/hva-org/echopoint/tree/a4d10105e15d3efc51175ea7c7eff055acf72808
+USB DAC support and vTTS runtime adapted for RickyOS Plus.
+vTTS https://github.com/tuanpmt/vtts/tree/v0.13.0
+
+
+LICENSE
+
+MIT License
+
+Copyright (c) 2025 CrossPoint Reader organization
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This MIT license covers original CrossPoint code, except where a file states
+other terms. Third-party code, fonts, icons, and data keep their own licenses.
+The combined firmware executable uses GPLv3 because it includes wolfSSL.
+See licenses/README.md for notices, license texts, and source instructions.
+
+
+lib/EspUsbHost/LICENSE
+
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+
+lib/vtts/LICENSE
+
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+
+lib/vtts/NOTICE
+
+vtts — tiny multilingual text-to-speech for microcontrollers
+Copyright 2026 the vtts authors
+
+This product includes software developed by third parties:
+
+- src/vtts/teacher/vits/ (attentions.py, commons.py, losses.py, mel_processing.py, models.py,
+  modules.py, transforms.py): copied from rhasspy/piper (commit 73c04d8,
+  src/python/piper_train/vits/), MIT License, Copyright (c) 2022 Michael Hansen, itself based on
+  VITS (jaywalnut310/vits, MIT License). See src/vtts/teacher/vits/LICENSE-piper.md.
+  monotonic_align.py is a numba re-implementation of the VITS monotonic alignment search.
+
+- runtime/ports/esp32p4/vtts_port_p4.c: the ESP32-P4 PIE multiply-accumulate approach follows
+  espressif/esp-nn (Apache License 2.0), src/fully_connected/esp_nn_fully_connected_s8_riscv_pie.c.
+
+Data used during development (not distributed in this repository, except one short sample):
+
+- InfoRe Technology public dataset No.1 (25 hours, Vietnamese read speech), via the Hugging Face
+  mirror doof-ferb/infore1_25hours (tagged CC-BY-4.0). tests/fixtures/sample_vi.wav is one
+  utterance from this dataset, resampled.
+- Teacher warm-start checkpoints from rhasspy/piper-checkpoints (vi_VN vais1000, en_US lessac).
+- Vietnamese Wikipedia sentences (CC-BY-SA) as distillation text input only.
+- English Wikipedia sentences (CC-BY-SA) as text input for speech synthesis only.
+- Speech synthesized with VoxCPM2 (Apache-2.0) from designed voices, as training data for the
+  bilingual Vietnamese-English voices (not distributed).
+
+Baselines compared against (run as black boxes, not included): sanoTTS (Ampixa) and Piper
+vi_VN-25hours_single.
+
+CMU Pronouncing Dictionary (cmudict), used by the English front-end
+(src/vtts/frontend/en/cmudict.py and the lexicon blob built from it):
+Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+Redistributed under the BSD 2-clause license reproduced in
+https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/LICENSE
+
+pypinyin 0.55.0 (https://github.com/mozillazg/python-pinyin), MIT License, Copyright (c) 2016
+mozillazg, 闲耘: its character and phrase reading data is the source of the Mandarin reading
+tables src/vtts/frontend/lexicons/zh/chars.tsv and phrases.tsv (generated by
+scripts/frontend/build_zh_lexicon.py; pypinyin itself is a development dependency only).
+License text: src/vtts/frontend/lexicons/zh/LICENSE-pypinyin.txt.
+
+Open JTalk dictionary (open_jtalk_dic_utf_8-1.11: mecab-naist-jdic, Copyright (c) 2009 Nara
+Institute of Science and Technology; parts from UniDic, Copyright (c) 2011-2017 The UniDic
+Consortium; Open JTalk, Copyright (c) 2008-2016 Nagoya Institute of Technology), BSD 3-clause
+licenses, used through pyopenjtalk 0.4.1 (https://github.com/r9y9/pyopenjtalk, MIT License): its
+word readings are the source of the Japanese reading tables
+src/vtts/frontend/lexicons/ja/words.tsv, after_kanji.tsv and kanji.tsv (generated by
+scripts/frontend/build_ja_lexicon.py; pyopenjtalk is a development dependency only). Japanese
+Wikipedia text (CC BY-SA) was used only to choose which words are frequent; no text is included.
+License texts: src/vtts/frontend/lexicons/ja/LICENSE-open_jtalk_dic.txt.
+
+PyThaiNLP 5.4 corpus data (https://github.com/PyThaiNLP/pythainlp; code Apache-2.0, word lists
+CC0-1.0, Copyright the PyThaiNLP project): words_th.txt and tnc_freq.txt (Thai National Corpus
+frequencies) are the source of the Thai word list src/vtts/frontend/lexicons/th/words.txt
+(generated by scripts/frontend/build_th_lexicon.py; PyThaiNLP itself is a development dependency
+only). TLTK (Thai Language Toolkit, BSD-3-Clause) was used only to measure agreement; nothing
+derived from it is included.
+
+German front-end: the stem list, exception tables and word lists in src/vtts/frontend/lexicons/de/
+are hand-written for this project (Apache-2.0); German Wikipedia text (CC BY-SA) was used only to
+find frequent words to check, no text is included. eSpeak NG (GPL-3.0) was used only to measure
+agreement (scripts/frontend/eval_de_g2p.py); nothing derived from it is included.
+eSpeak NG (https://github.com/espeak-ng/espeak-ng, GPL-3.0) is called as an external program by
+scripts/frontend/eval_latin_g2p.py only to measure the agreement of the Italian and Turkish
+front-ends; it is not a dependency and nothing derived from it is included. The Italian and
+Turkish tables (src/vtts/frontend/lexicons/it/, lexicons/tr/) are hand-written.
+Koziev/NLP_Datasets (https://github.com/Koziev/NLP_Datasets, CC0-1.0, Ilya Koziev): the stressed
+word forms of Stress/all_accents.tsv are the source of the Russian stress tables
+src/vtts/frontend/lexicons/ru/stress_suffixes.tsv and stress.tsv (generated by
+scripts/frontend/build_ru_stress.py). Russian Wikipedia text (CC BY-SA) was used only to count
+words (which forms to keep, which words are written with ё); no text is included. eSpeak NG
+(GPL-3.0) was used only to measure agreement (scripts/frontend/eval_ru_g2p.py, eval_pl_g2p.py);
+nothing derived from it is included. Polish Wikipedia text (CC BY-SA) was used only as synthesis
+input and to look for pronunciation exceptions; no text is included.
+QCRI WikiNews diacritized test set (github.com/kdarwish/Farasa, WikiNewsTruth.txt; "feel free
+to copy and distribute"; Qatar Computing Research Institute) was used only to measure the Arabic
+vowel restoration (scripts/frontend/eval_ar_vowels.py); nothing from it is included. The Arabic
+word table src/vtts/frontend/lexicons/ar/words.tsv is hand-written from the maintainer's and
+Claude's own knowledge of Arabic; no entry is copied or derived from Tashkeela, SAMA/Buckwalter,
+Mishkal/Arramooz, CAMeL or any other GPL, LDC or CC BY-SA resource. Arabic Wikipedia text (CC
+BY-SA) was used only to choose which words are frequent.
+eSpeak NG (GPL-3.0, https://github.com/espeak-ng/espeak-ng) was used only to measure the agreement
+of the Finnish and Greek front-ends (scripts/frontend/eval_espeak_fi_el.py); nothing derived from it
+is included. Finnish and Greek Wikipedia text (CC BY-SA) is used only as synthesis input and is
+not included.
+Malay: the tables in src/vtts/frontend/lexicons/ms/ are hand-written for this project. eSpeak NG
+(GPL-3.0, run as an external program) was used only to measure agreement; nothing derived from it
+is included.
+
+Tagalog: the tables in src/vtts/frontend/lexicons/tl/ are hand-written for this project.
+Wiktionary pronunciations (CC BY-SA, through a kaikki.org extract) were used only to measure
+agreement at evaluation time; nothing derived from them is included.
+
+Swahili: the tables in src/vtts/frontend/lexicons/sw/ are hand-written for this project. eSpeak
+NG (GPL-3.0, run as an external program) was used only to measure agreement; nothing derived from
+it is included.
+eSpeak NG (GPL-3.0) was used only to measure the agreement of the Dutch, Swedish and Norwegian
+front-ends (scripts/frontend/eval_g2p_espeak.py); nothing derived from it is included. Their rules,
+exception tables and word lists (src/vtts/frontend/lexicons/nl, sv, no) are hand-written.
+
+Google language-resources (https://github.com/google/language-resources), Khmer pronunciation
+lexicon km/data/lexicon.tsv (CC BY 4.0, Copyright 2018 Google Inc.): the Khmer word list, onset and
+rhyme tables and override readings in src/vtts/frontend/lexicons/km/ are derived from it
+(scripts/frontend/build_km_lexicon.py). Khmer Wikipedia text (CC BY-SA) was used only to count how
+often each lexicon word occurs; no text is included.
+
+Google language-resources, Burmese pronunciation grammar my/burmese.grm and Zawgyi test
+pairs my/zawgyi_unicode_test.tsv (Apache-2.0, Copyright 2015, 2016 Google Inc.): the onset, rhyme and
+syllable-exception rules of src/vtts/frontend/my/g2p_my.py follow the grammar; the test pairs were
+used to check the Zawgyi converter. English Wiktionary (CC BY-SA, via kaikki.org) was used only to
+measure agreement (scripts/frontend/eval_my_g2p.py); nothing derived from it is included.
+
+Development tools: much of the code, the training and data pipelines, the firmware and the
+documentation were written with Claude Code (Anthropic, https://claude.com/claude-code), directed
+and reviewed by the maintainer. Commits made this way carry a "Co-Authored-By: Claude" trailer.
+
+NST pronunciation lexicon for Danish (Nordic Language Technology; distributed by the National
+Library of Norway, Språkbanken, https://www.nb.no/sprakbanken/, under CC0 1.0): the source of the
+Danish readings in src/vtts/frontend/lexicons/da/lexicon.tsv and words.txt (generated by
+scripts/frontend/build_da_lexicon.py). Danish Wikipedia text (CC BY-SA) was used only to choose
+which words are frequent; no text is included. eSpeak NG (GPL-3.0) was used only to measure
+agreement; nothing derived from it is included.
+
+Lao word list src/vtts/frontend/lexicons/lo/words.txt (generated by
+scripts/frontend/build_lo_lexicon.py) from: lo_spellcheck_dict.txt of Google's language-resources
+(https://github.com/google/language-resources, Copyright 2015 Google Inc., Apache License 2.0), and
+the Lao-English dictionary of the E-Government Center, Ministry of Posts and Telecommunications of
+Laos (MIT License, Copyright (c) 2015 The E-Government Center), as distributed with LaoNLP
+(https://github.com/wannaphong/LaoNLP, Apache-2.0). Lao Wikipedia text (CC BY-SA) was used only to
+count which words are used; no text is included.
+
+
+lib/vtts/README.EchoPoint.md
+
+# vtts in EchoPoint
+
+On-device text-to-speech runtime used by read-aloud (`CROSSPOINT_TTS`, envs
+`metalio_eink4-audiobook-tts`, the release env `metalio_eink4-audiobook-gh_release`, and for the
+Metalio E-Ink 4 Plus `metalio_eink4_plus-audiobook-tts` and its release env). It is
+vendored with local patches. Only the English and Vietnamese front-ends are built.
+
+- Upstream: https://github.com/tuanpmt/vtts, tag v0.13.0, commit
+  `794e36c52b3b1e73da56e4c7bbb0f4dbf5ad8289`, directory `runtime/`.
+- License: Apache-2.0 (`LICENSE`). `NOTICE` is the upstream file, copied unchanged.
+  The firmware is GPLv3; Apache-2.0 code can be included in it.
+
+## Files
+
+Copied unchanged from upstream `runtime/` (but see patch 1 for the two name functions added to `vtts_kernels_ref.c` and `vtts_port_s3.c`, and for the `__XTENSA__` guard around `vtts_port_s3.c`):
+
+| Here | Upstream |
+| --- | --- |
+| `include/vtts.h`, `vtts_jlex.h`, `vtts_langs.h`, `vtts_lex.h`, `vtts_port.h`, `vtts_resample.h`, `vtts_rlex.h`, `vtts_text.h`, `vtts_zlex.h` | `include/` (all headers) |
+| `src/vtts_model.c`, `vtts_kernels_ref.c`, `vtts_text_lt.c`, `vtts_lex.c` | `src/` |
+| `src/*.h` (language headers and tables) | `src/`, only the headers the sources above include |
+| `src/port/vtts_port_s3.c` | `ports/esp32s3/` |
+
+Copied with local patches (see below): `src/vtts_synth.c`, `src/vtts_text.c`,
+`src/vtts_text_en.c`, `src/port/vtts_par_freertos.c` (from `ports/freertos/`).
+
+New in this repository: `include/vtts_runtime.h`, `include/vtts_par.h`, `src/vtts_rt.h`,
+`src/vtts_runtime.c`, `src/port/vtts_port_s31.c`, `library.json`, this file.
+
+Not vendored: `vtts_resample.c` (the firmware's `PcmPipeline` resamples), `vtts_re.c`, the other
+language modules, `ports/esp32p4`, tools, tests, bench. `vtts_text_lt.c` is needed even with Spanish,
+Indonesian and Portuguese off: it builds the Unicode tables and the English word list that
+`vtts_text.c` calls. The language headers are needed because `vtts_text.c` includes them all.
+
+## Build (library.json)
+
+- `-O2` with `-Os` unflagged (Arduino builds with `-Os`), `-fno-math-errno`,
+  `-DVTTS_BLOCK=64 -DVTTS_HEAD_BLOCK=16 -DVTTS_STREAM_STEP=64`: the upstream ESP-IDF firmware flags.
+- `-DVTTS_ENABLE_<L>=0` for the 27 optional languages in `include/vtts_langs.h`.
+  English and Vietnamese are always built.
+- `"libArchive": false`: the weak C kernels in `vtts_kernels_ref.c` must lose to the strong ones in
+  `src/port/vtts_port_s3.c`, `src/port/vtts_port_s31.c` and `vtts_par_freertos.c`. An archive would
+  let the linker pick the weak ones. ESP32-S3: check with `objdump -d` on the linked ELF that
+  `vtts_dots_s8s8` contains `ee.vmulas`. ESP32-S31: the boot log line `Read-aloud build: kernels
+  esp32s31-pie` shows that `vtts_port_s31.c` was linked; `kernels c` means it was not (it compiled empty, or the
+  weak default won the link).
+- `vtts_s3_kernel` stays 0, the default: the plain-loop kernel with the frame loop in assembly
+  (`dots_frames`). The SIMD path needs 16-byte aligned pointers and lengths that are multiples of
+  16, otherwise it runs scalar code: load the model blob at a 16-byte aligned address.
+- Do not define `VTTS_PROFILE`; it needs `vtts_now_us`.
+- The library is in `lib_ignore` of every env except `metalio_eink4-audiobook-tts`,
+  `metalio_eink4-audiobook-gh_release`, `metalio_eink4_plus-audiobook-tts` and
+  `metalio_eink4_plus-audiobook-gh_release`.
+
+## Local patches
+
+Search for `EchoPoint` in the sources to find each change.
+
+### 1. Parallel worker (`src/port/vtts_par_freertos.c`, new `include/vtts_par.h`)
+
+Why: upstream creates the worker task and two semaphores on the first call and ignores a failed
+creation. The caller then waits forever on `xSemaphoreTake(done, portMAX_DELAY)`. The worker also
+runs at priority 23 on core 1, and a long synthesis can starve the idle task of core 0 (task
+watchdog).
+
+- Priority, core and stack are `VTTS_PAR_PRIORITY` (2), `VTTS_PAR_CORE` (1), `VTTS_PAR_STACK`
+  (4096). Override with `-D`.
+- `int vtts_par_init(void)` creates the semaphores and the task, checks each step, releases
+  everything on failure and returns -1. It is idempotent. After a failure `vtts_par_run` runs on
+  the calling core. The caller can log the result; the library does not log.
+- `int vtts_par_deinit(void)` stops the worker and frees the semaphores. Not while `vtts_par_run`
+  runs. It returns -1 if the worker does not exit within 100 ticks.
+- `vtts_par_run` calls `vTaskDelay(1)` when more than 200 ms passed since the last yield.
+- `vtts_par_stats` (raw `printf`) is replaced by `vtts_par_get_stats(vtts_par_stats_t*, reset)`.
+- `vtts_port_name()` and `vtts_par_name()` return the names of the linked kernels for the boot
+  log: `esp32s3-simd`, `esp32s31-pie` and `freertos` from the ports, `c` and `single-core` from
+  the weak defaults in `vtts_kernels_ref.c`.
+- `vtts_par_enable`, `vtts_par_simd_enable`, `vtts_par_init`, `vtts_par_deinit`,
+  `vtts_par_get_stats`, `vtts_port_name`, `vtts_par_name` are declared in `vtts_par.h` (upstream has no header for them).
+- ESP32-S31 (Metalio E-Ink 4 Plus): upstream's branch claims work from both ends of the range,
+  with the caller on core 1 (PIE) and the worker on core 0 at priority 9. Here the PIE kernels are
+  EchoPoint's own `src/port/vtts_port_s31.c` and run in the worker, which keeps the core, priority
+  and stack macros above (core 1, the only S31 core with PIE). The caller, the synthesis task on
+  core 0, takes the C path and claims single items, not blocks of n / 16.
+- `src/port/vtts_port_s3.c` builds only for Xtensa (`__XTENSA__`).
+- `src/port/vtts_port_s31.c` (new, not from upstream; upstream's `ports/esp32p4` is not vendored)
+  builds only for the ESP32-S31. Its int8 dot products use `esp.vmulas.s8.xacc` on core 1 and the C
+  loop elsewhere. The first call on core 1 checks the vector result against the C one and turns
+  the vector path off on a mismatch.
+
+### 2. Static data in a caller-provided block (`vtts_synth.c`, `vtts_text.c`, `vtts_text_en.c`, new `vtts_runtime.[ch]`, `vtts_rt.h`)
+
+Why: upstream keeps about 40 KB in static arrays. On the ESP32-S3 these would sit in internal RAM
+(BSS cannot be placed in PSRAM), where the BLE page turner leaves about 66 KB free.
+
+The arrays now live in one block (`vtts_runtime_bytes()`, 39,968 bytes on the S3). The caller
+allocates it, for example in PSRAM, 16-byte aligned, and calls `vtts_runtime_bind(mem, bytes)`.
+
+| Upstream static | Bytes (32-bit) | Where |
+| --- | --- | --- |
+| `s_gelu` (GELU table) | 8,200 | `vtts_synth.c` |
+| `s_tw` (iSTFT twiddles) | 2,056 | `vtts_synth.c` |
+| `s_hann`, `s_envp` (window) | 8,192 + 2,048 | `vtts_synth.c` |
+| `static st_t st` (stream state) | 2,004 | `vtts_synth.c`, `stream_run` |
+| `cs`, `ce`, `tag`, `neu` | 3 x 4,096 + 1,024 | `vtts_text.c`, `v2_sentence` |
+| `static words_t wt` | 4,112 | `vtts_text_en.c`, `vtts_en_normalize` |
+
+Behaviour is unchanged. Binding zeroes the block, so the lazily built tables are built on first
+use, as before. Calls that need the block fail when it is not bound: `vtts_stream_arena_bytes`
+returns 0, the synthesis calls return `VTTS_ERR_ARGS`, `vtts_text_to_ids_ex` returns -1.
+`vtts_stream_arena_bytes` still must not run during a synthesis: its dry run uses the same
+`st_t`, as in upstream.
+
+## Checks done when vendoring
+
+- A host build of `src/*.c` (no port files) with the flags above plus `-ffp-contract=off` links
+  with no unresolved symbols and no warnings under `-Wall -Wextra`.
+- Streaming synthesis through the bound block (first chunk 12, chunk 128, 150 ms between text
+  chunks) gives samples identical to the upstream `vtts_say` render of the same text, model and
+  length scale, for the English S voice (`lex_en.bin`, length scale 1.49) and the Vietnamese S
+  voice (nu-10, length scale 1.00).
+- Every `.c` compiles with the Xtensa S3 toolchain. `vtts_dots_s8s8` in `vtts_port_s3.o` contains
+  `ee.vmulas.s8.accx`.
+
+## Updating
+
+1. Check out the new upstream tag in a scratch directory.
+2. For each patched file, take the diff between the old upstream commit above and the new one,
+   and apply it here, for example with `git merge-file <here> <old-upstream> <new-upstream>`.
+   Copy the unchanged files over.
+3. Re-run the sources list: `gcc -MM` over the `.c` files shows which `src/*.h` are needed.
+4. Check that no new static array over 512 bytes appeared (`nm -S --size-sort` on the objects,
+   look for `b` and `d` symbols), that `vtts_dots_s8s8` still has `ee.vmulas` in the S3 build,
+   and that the Plus boot log still says `kernels esp32s31-pie`.
+5. Re-run the host render check and update the commit and tag in this file.
