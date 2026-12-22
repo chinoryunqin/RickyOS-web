@@ -49,16 +49,16 @@
       ]
     },
     {
-      "version": "1.3.17",
+      "version": "1.3.18",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "plus-install",
       "board": "metalio-plus-s31",
       "chipId": 32,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-Plus-1.3.17.bin",
-      "bytes": 6457392,
-      "sha256": "c8fbaf52f10127f943cb358ff2d478516c19d0b14cf230d6985cb429c2e425e8",
+      "file": "firmware/RickyOS-Plus-1.3.18.bin",
+      "bytes": 6472320,
+      "sha256": "5bb35fefbcd6226d1339236a04f5d3fbb07c3e353fc39d19f2ea2dd5e6ecdeb8",
       "bootloader": {
         "offset": 8192,
         "file": "firmware/RickyOS-Plus-1.2.3-bootloader.bin",
@@ -72,21 +72,21 @@
         "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
       },
       "notes": [
-        "阅读菜单换上新图标，「更多」移至顶部。",
-        "翻页动画和强度可在同一处调整，默认「涟漪 · 强」，保留已有设置。",
-        "优化连续翻页和页面预加载，支持预加载带页底注释的正文。",
-        "优化文字刷新效果，减少翻页白闪。",
-        "优化 TXT 和 Markdown 章节标题查询。",
-        "优化书库与应用之间的切换，减少重复绘制。"
+        "新增 6 种章节标题样式，支持按书独立设置。",
+        "优化阅读菜单，可直接切换章节标题。",
+        "加快书库封面网格翻页，回翻更流畅。",
+        "修复部分 EPUB 注释无法显示的问题。",
+        "修复部分系统文字重叠或显示不全的问题。",
+        "改善夜间模式翻页时偶发的画面错位。"
       ],
       "pdfAssets": {
-        "file": "firmware/RickyOS-Plus-1.3.17-pdf-assets.bin",
+        "file": "firmware/RickyOS-Plus-1.3.18-pdf-assets.bin",
         "bytes": 2622214,
         "sha256": "6c0bc252102b1dd8151451532e849f4a4cee573547fd0c942f3a611ff9a6a321",
         "offset": 13172736
       },
       "pdfDownload": {
-        "file": "firmware/RickyOS-Plus-1.3.17-pdf-only.bin",
+        "file": "firmware/RickyOS-Plus-1.3.18-pdf-only.bin",
         "bytes": 1449062,
         "sha256": "6334f96e860b3f9de77f36061dd0d2acd6463af6b9873cf51a12ec33b9727c16"
       }
