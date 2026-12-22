@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self' blob:; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>EPUB optimizer · RickyOS Toolbox</title>
+<meta name="description" content="Optimize EPUB images for e-ink, compare grayscale previews, and download your books. All processing stays on your device.">
+<link rel="alternate" hreflang="zh-CN" href="https://rickyaistudio.com/tools/">
+<link rel="alternate" hreflang="en" href="https://rickyaistudio.com/en/tools/">
+<link rel="stylesheet" href="../../assets/home-CYf3x27h.css">
+<link rel="stylesheet" href="../../assets/site-languages.css">
+<link rel="stylesheet" href="../../tools/tools.css">
+<script defer src="../../tools/jszip.min.js"></script>
+<script type="module" src="../../tools/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="h-header"><div class="wrap">
+<a class="h-brand" href="../../en/">RICKY AI STUDIO</a>
+<nav class="h-nav" aria-label="Site navigation"><a href="../../en/rickyos.html">RickyOS</a><a class="tool-link" aria-current="page" href="../../en/tools/">Toolbox</a><a href="../../en/developers.html">Developer Program</a><a href="../../en/verse.html">RickyVerse</a><a href="../../en/27.html">RickyOS 27</a><a class="h-cta" href="../../en/install.html">Install RickyOS</a><a class="site-reddit" href="https://www.reddit.com/r/RickyOS/">Reddit</a><a class="site-language" href="../../tools/" lang="zh-CN" hreflang="zh-CN">中文</a></nav>
+</div></header>
+<main id="main" class="wrap">
+  <div class="mast">
+    <h1><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12h20M8 11v3m8-3v3"/></svg>RickyOS Toolbox</h1>
+    <a href="#guide">How to use<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.3 2.7Q12 12 12 14m0 3h.01"/></svg></a>
+  </div>
+  <div id="workspace">
+    <section class="stage" aria-label="Image comparison">
+      <div class="topline"><button id="original">Original</button><button id="processed">Optimized</button></div>
+      <div class="display">
+        <div id="book" class="sample">
+          <img id="before" src="../../tools/tides.svg" alt="Original">
+          <div id="after"></div>
+          <div class="cut"><span><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></div>
+          <input type="range" min="0" max="100" value="52" id="compare" aria-label="Compare original and optimized image">
+        </div>
+        <p id="empty" hidden></p>
+      </div>
+      <div class="pager">
+        <button id="prev" hidden aria-label="Previous image"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+        <span id="caption">Sample cover · Drag to compare</span>
+        <button id="next" hidden aria-label="Next image"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+    </section>
+    <div class="intro">
+      <h2>EPUB optimizer</h2>
+      <p>Fit illustrations to your e-reader while keeping text reflowable.</p>
+    </div>
+    <section class="controls" aria-label="Optimization settings">
+      <div id="drop">
+        <button class="primary" id="pick"><svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>Choose EPUB files</button>
+        <input id="files" type="file" accept=".epub,application/epub+zip" multiple hidden>
+        <p>Drop books here or <button class="link" id="sample">try a sample</button></p>
+      </div>
+      <div id="queue" hidden>
+        <div class="line"><strong id="count"></strong><button class="link" id="more">Add files</button><button id="clear" class="link">Clear</button></div>
+        <div id="rows"></div>
+        <button id="edit" class="link" hidden><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Edit images</span></button>
+      </div>
+      <p id="notice" role="alert" hidden></p>
+      <fieldset id="options">
+        <div class="line"><label for="device">Reader</label>
+          <select id="device">
+            <option value="plus">Metalio E-Ink4 Plus · 684 × 1216</option>
+            <option value="pico">Read Pico · 684 × 1216</option>
+            <option value="a4">EEGO A4 · 552 × 768</option>
+            <option value="original">Original dimensions</option>
+          </select>
+        </div>
+        <div class="line"><label for="quality">Image quality</label><input type="range" id="quality" min="30" max="100" step="1" value="85"><output for="quality" id="percent">85%</output></div>
+        <div class="line"><label for="gray">Convert to grayscale</label><input type="checkbox" role="switch" id="gray" checked></div>
+        <details id="advanced">
+          <summary>More settings<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="line"><label for="crop">Trim margins</label><input type="checkbox" role="switch" id="crop"></div>
+          <div class="line"><label for="mode">Image layout</label>
+            <select id="mode">
+              <option value="fit">Fit to screen</option>
+              <option value="rotate">Rotate wide images</option>
+              <option value="horizontal">Rotate &amp; slice</option>
+              <option value="vertical">Slice vertically</option>
+              <option value="ltr">Halve · Left first</option>
+              <option value="rtl">Halve · Right first</option>
+            </select>
+          </div>
+          <div class="line"><label for="direction">Rotation</label><select id="direction"><option value="cw">Clockwise</option><option value="ccw">Counterclockwise</option></select></div>
+          <div class="line"><label for="overlap">Min. overlap</label><select id="overlap"><option value="5">5%</option><option value="10">10%</option><option value="15">15%</option></select></div>
+          <p class="hint">Slices fit the screen width. Covers, ornaments and fixed layouts are never trimmed, rotated or split.</p>
+          <div class="line"><label for="rename">Name by title and author</label><input type="checkbox" role="switch" id="rename"></div>
+          <div class="line"><label for="autoLog">Auto-download log</label><input type="checkbox" role="switch" id="autoLog"></div>
+          <div class="line"><label for="remember">Remember settings</label><input type="checkbox" role="switch" id="remember"></div>
+          <p class="hint">Optimization changes the file hash. Keep the original if you sync reading progress.</p>
+        </details>
+      </fieldset>
+      <div id="run" hidden>
+        <progress max="100" value="0" hidden aria-label="Progress"></progress>
+        <p id="feedback" role="status"></p>
+        <button class="primary" id="start">Optimize</button>
+        <button class="link" hidden id="cancel">Cancel</button>
+        <a class="primary" id="download" hidden download>Download EPUB</a>
+        <a id="log" class="link" hidden download="RickyOS-EPUB.txt">Download log</a>
+      </div>
+      <p class="private"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></svg>Books stay in this browser. No uploads.</p>
+    </section>
+  </div>
+  <dialog id="gallery" aria-labelledby="editorTitle">
+    <div class="editorTop">
+      <div><h2 id="editorTitle">Edit images</h2><p id="bookName"></p></div>
+      <button id="done" class="primary">Done</button>
+    </div>
+    <div class="bulk">
+      <select id="bulkMode" aria-label="Batch layout"></select>
+      <button id="applyBook" class="link">Apply to this book</button>
+    </div>
+    <p class="hint">Select a thumbnail to compare. Edits apply to this book only. Protected images are skipped.</p>
+    <div id="galleryGrid"></div>
+    <div class="editorPager"><button id="backPage" class="link">Previous</button><span id="galleryPage"></span><button id="nextPage" class="link">Next</button></div>
+  </dialog>
+  <section id="guide">
+    <h2>How to use</h2>
+    <details><summary>How do I get the book onto my reader?</summary>
+      <p>Choose a book, adjust the quality and drag the divider to compare. Select Optimize, download the new file and transfer it via USB or your reader’s file transfer page. Your original stays intact.</p></details>
+    <details><summary>What changes in the book?</summary>
+      <p>Supported JPEG, PNG, GIF, WebP and BMP images are encoded as JPEG. Image references are updated and simple SVG wrappers are simplified. The preview shows the image, not a simulated screen. GIFs are flattened to a single frame. Text-heavy books may not shrink.</p></details>
+    <details><summary>Which files are supported?</summary>
+      <p>Use unencrypted, single-rendition EPUB files in batches of up to 20 books or 200 MB total, up to 120 MB each, 320 MB unpacked and 48 MB per entry. For image-heavy books, try one at a time on a computer. Closing the page clears your files.</p></details>
+  </section>
+</main>
+<footer class="wrap"><span>© Ricky AI Studio</span><a href="../../tools/licenses.txt">Licenses</a></footer>
+</body>
+</html>

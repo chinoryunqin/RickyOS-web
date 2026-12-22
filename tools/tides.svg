@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1600" viewBox="0 0 600 800">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#92cfdf"/><stop offset=".78" stop-color="#fff0ca"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#47b7bd"/><stop offset="1" stop-color="#005278"/></linearGradient>
+ <path id="bird" d="M0 0 Q14 -4 24 6 Q33 -8 54 -9 Q36 -3 25 13 Q15 3 0 0" fill="#073754"/>
+ <path id="fir" d="M0 0l-2 -54 -22 5 15 -14 -11 3 15 -14 -12 5 12 -24 -8 4 9 -16 -4 2 8 -28 7 30 -3 -3 10 19 -8 -5 10 24 -10 -6 16 17 -13 -4 14 12 -20 -5 1 52" fill="#073552"/>
+ <path id="foam" d="M-20 5q45 -9 81 -3t99 0q-43 7 -82 2t-98 1"/>
+</defs>
+<rect width="600" height="800" fill="url(#sky)"/>
+<circle cx="178" cy="332" r="88" fill="#ff5837"/>
+<g fill="#fff7df">
+ <path d="M-10 235 Q38 236 64 248 T207 259 L0 262 M455 206 Q505 204 532 189 T610 179 V207 M383 237 Q471 234 492 226 T612 217 V238"/>
+ <path d="M-4 313L203 310 Q162 308 140 306 T81 301 Q45 275 -4 285 M61 341 L276 336 L131 336 M111 363 L241 358 L160 358"/>
+</g>
+<g fill="#073552" text-anchor="middle">
+ <text x="300" y="154" font-family="Georgia,Times New Roman,serif" font-size="151" letter-spacing="-6">Tides</text>
+ <text x="306" y="205" font-family="Songti SC,STSong,serif" font-size="31" letter-spacing="13">潮 汐</text>
+</g>
+<use xlink:href="#bird" transform="translate(294 279) scale(.88)"/>
+<use xlink:href="#bird" transform="translate(356 248) scale(.46)"/>
+<use xlink:href="#bird" transform="translate(271 309) scale(.44)"/>
+<path fill="#77b2bd" d="M0 430L76 384L106 396L202 357L267 387L325 370L339 376L445 326L462 328L564 269L600 287V510H0"/>
+<path fill="#3f90ab" d="M0 361L40 381L59 376L147 418L242 440L367 378L385 379L491 338L600 299V525H0"/>
+<path fill="#156987" d="M0 407L54 421L87 417L144 440L171 443L226 471L363 437L501 406L600 414V514H0"/>
+<path fill="#fef1d4" d="M0 466h600v20H0"/>
+<path fill="url(#water)" d="M0 470h600v330H0z"/>
+<g fill="#fef6dc">
+ <path d="M0 488L226 483L181 490L249 491L32 501L138 491L0 493M139 511L428 499L388 510L257 512L312 515L117 526L176 518L88 516M0 551L208 532L135 547L226 540L88 556L37 555L42 549M128 578L303 559L253 573L382 566L182 586L229 576"/>
+</g>
+<g fill="#0a3b58">
+ <path d="M354 371H504V393H354zM342 326L430 291L514 326ZM428 294V266H432V294Z"/>
+ <path fill="#feefd1" d="M368 327H490V370H368Z"/>
+ <path d="M367 323H374V375H367ZM395 323H400V375H395ZM459 323H464V375H459ZM485 323H492V375H485Z"/>
+ <path d="M349 383L369 373H493L511 383L477 401L503 504H353L380 401Z"/>
+ <path fill="#fff0cb" d="M380 393H476L493 498H356Z"/>
+ <path fill="#f65735" d="M374 420H480L487 454H365Z"/>
+ <path fill="#123853" opacity=".3" d="M436 393H476L497 499H432Z"/>
+ <path d="M412 397H422V414H412ZM405 462H420V492H405Z"/>
+ <path d="M334 382V351H524V382H519V355H339V382Z"/>
+ <path stroke="#0a3b58" stroke-width="4" d="M354 354V382M504 354V382M430 358V382"/>
+</g>
+<path fill="#15536a" d="M600 396L535 431L509 486L397 480L370 469L324 484L296 512L271 515L240 541L467 534L600 551Z"/>
+<g>
+ <use xlink:href="#fir" transform="translate(546 518) scale(1.14)"/><use xlink:href="#fir" transform="translate(520 519) scale(.68)"/>
+ <use xlink:href="#fir" transform="translate(587 488) scale(1.67)"/><use xlink:href="#fir" transform="translate(355 516) scale(.6)"/>
+</g>
+<path fill="#072f4b" d="M600 450L546 473L510 502L456 488L407 500L373 494L356 514L301 528L263 553L425 550L369 569L479 572L410 592L600 610Z"/>
+<path fill="#ffa675" d="M286 542L345 525L384 504L398 511L345 540L351 530L328 540M408 511L459 493L478 500L449 503L430 523L433 508"/>
+<path fill="#fff6dc" d="M350 548L187 556L303 558L256 567L434 557L352 555M604 585L482 581L540 588L447 596L600 594"/>
+<path fill="#fcf1d4" d="M174 511L116 615L179 607ZM185 535L189 606L226 608Z"/>
+<path fill="#092f4b" d="M179 505H182L187 624H182ZM92 623L233 616L214 635L122 638Z"/>
+<path fill="#ee522f" d="M179 503L145 521L180 515Z"/>
+<path fill="#fff7da" d="M36 646L221 638L133 648L264 640L121 654M444 605L303 624L441 613L384 624L527 602"/>
+<g fill="#76d4ce">
+ <use xlink:href="#foam" transform="translate(43 602) scale(.8)"/>
+ <use xlink:href="#foam" transform="translate(339 637) scale(1.7)"/>
+ <use xlink:href="#foam" transform="translate(195 674) scale(1.5)"/>
+ <use xlink:href="#foam" transform="translate(64 662)"/>
+</g>
+<path fill="#083a5a" d="M0 646Q107 660 151 683T339 678Q513 632 600 657V800H0Z"/>
+<path fill="#f9eed0" d="M0 662Q98 662 163 693T392 676Q482 648 600 676Q489 655 408 683Q244 735 152 695T0 676"/>
+<path fill="#061f38" d="M0 682Q58 671 157 714T416 706T600 681V800H0Z"/>
+<g fill="#2888a1"><use xlink:href="#foam" transform="translate(21 705) rotate(11)"/><use xlink:href="#foam" transform="translate(431 717) rotate(-8)"/></g>
+<text x="300" y="769" text-anchor="middle" fill="#ffefd0" font-size="18" font-family="Georgia,serif" letter-spacing="3">Ricky AI Studio</text>
+</svg>

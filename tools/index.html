@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self' blob:; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>EPUB 优化 · RickyOS 工具箱</title>
+<meta name="description" content="在浏览器里批量优化 EPUB 插图，预览墨水屏灰度效果，免费下载优化后的电子书。">
+<link rel="alternate" hreflang="zh-CN" href="https://rickyaistudio.com/tools/">
+<link rel="alternate" hreflang="en" href="https://rickyaistudio.com/en/tools/">
+<link rel="stylesheet" href="../assets/home-CYf3x27h.css">
+<link rel="stylesheet" href="../assets/site-languages.css">
+<link rel="stylesheet" href="../tools/tools.css">
+<script defer src="../tools/jszip.min.js"></script>
+<script type="module" src="../tools/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="h-header"><div class="wrap">
+<a class="h-brand" href="../">RICKY AI STUDIO</a>
+<nav class="h-nav" aria-label="网站导航"><a href="../rickyos.html">RickyOS</a><a class="tool-link" aria-current="page" href="../tools/">工具箱</a><a href="../developers.html">开发者计划</a><a href="../verse.html">RickyVerse</a><a href="../27.html">RickyOS 27</a><a class="h-cta" href="../install.html">安装 RickyOS</a><a class="site-reddit" href="https://www.reddit.com/r/RickyOS/">Reddit</a><a class="site-language" href="../en/tools/" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main" class="wrap">
+  <div class="mast">
+    <h1><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12h20M8 11v3m8-3v3"/></svg>RickyOS 工具箱</h1>
+    <a href="#guide">使用说明<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.3 2.7Q12 12 12 14m0 3h.01"/></svg></a>
+  </div>
+  <div id="workspace">
+    <section class="stage" aria-label="图片对比预览">
+      <div class="topline"><button id="original">原图</button><button id="processed">优化后</button></div>
+      <div class="display">
+        <div id="book" class="sample">
+          <img id="before" src="../tools/tides.svg" alt="原图">
+          <div id="after"></div>
+          <div class="cut"><span><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></div>
+          <input type="range" min="0" max="100" value="52" id="compare" aria-label="拖动对比原图和优化后效果">
+        </div>
+        <p id="empty" hidden></p>
+      </div>
+      <div class="pager">
+        <button id="prev" hidden aria-label="上一张"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+        <span id="caption">示例封面 · 拖动滑块对比</span>
+        <button id="next" hidden aria-label="下一张"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+    </section>
+    <div class="intro">
+      <h2>EPUB 优化</h2>
+      <p>为墨水屏调整书中插图，保留可排版的正文。</p>
+    </div>
+    <section class="controls" aria-label="优化设置">
+      <div id="drop">
+        <button class="primary" id="pick"><svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>选择 EPUB 文件</button>
+        <input id="files" type="file" accept=".epub,application/epub+zip" multiple hidden>
+        <p>也可以拖入多本书，或<button class="link" id="sample">试用样书</button></p>
+      </div>
+      <div id="queue" hidden>
+        <div class="line"><strong id="count"></strong><button class="link" id="more">添加文件</button><button id="clear" class="link">清空</button></div>
+        <div id="rows"></div>
+        <button id="edit" class="link" hidden><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>逐图设置</span></button>
+      </div>
+      <p id="notice" role="alert" hidden></p>
+      <fieldset id="options">
+        <div class="line"><label for="device">阅读设备</label>
+          <select id="device">
+            <option value="plus">无名 Plus · 684 × 1216</option>
+            <option value="pico">Read Pico · 684 × 1216</option>
+            <option value="a4">EEGO A4 · 552 × 768</option>
+            <option value="original">原图尺寸</option>
+          </select>
+        </div>
+        <div class="line"><label for="quality">图片质量</label><input type="range" id="quality" min="30" max="100" step="1" value="85"><output for="quality" id="percent">85%</output></div>
+        <div class="line"><label for="gray">转为灰度</label><input type="checkbox" role="switch" id="gray" checked></div>
+        <details id="advanced">
+          <summary>更多设置<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="line"><label for="crop">自动裁边</label><input type="checkbox" role="switch" id="crop"></div>
+          <div class="line"><label for="mode">插图处理</label>
+            <select id="mode">
+              <option value="fit">完整显示</option>
+              <option value="rotate">横图旋转 90°</option>
+              <option value="horizontal">横向分割 · 先旋转</option>
+              <option value="vertical">纵向分割 · 不旋转</option>
+              <option value="ltr">左右对半 · 从左读</option>
+              <option value="rtl">左右对半 · 从右读</option>
+            </select>
+          </div>
+          <div class="line"><label for="direction">旋转方向</label><select id="direction"><option value="cw">顺时针</option><option value="ccw">逆时针</option></select></div>
+          <div class="line"><label for="overlap">分割最小重叠</label><select id="overlap"><option value="5">5%</option><option value="10">10%</option><option value="15">15%</option></select></div>
+          <p class="hint">横向和纵向分割按设备宽度自动切片。封面、分隔图和固定版式不裁边、不旋转、不分割。</p>
+          <div class="line"><label for="rename">用书名和作者命名</label><input type="checkbox" role="switch" id="rename"></div>
+          <div class="line"><label for="autoLog">自动下载处理日志</label><input type="checkbox" role="switch" id="autoLog"></div>
+          <div class="line"><label for="remember">记住设置</label><input type="checkbox" role="switch" id="remember"></div>
+          <p class="hint">优化会改变文件校验值。使用阅读进度同步时，请保留原书。</p>
+        </details>
+      </fieldset>
+      <div id="run" hidden>
+        <progress max="100" value="0" hidden aria-label="处理进度"></progress>
+        <p id="feedback" role="status"></p>
+        <button class="primary" id="start">开始优化</button>
+        <button class="link" hidden id="cancel">取消处理</button>
+        <a class="primary" id="download" hidden download>下载 EPUB</a>
+        <a id="log" class="link" hidden download="RickyOS-EPUB.txt">下载处理日志</a>
+      </div>
+      <p class="private"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></svg>仅在本机浏览器处理，书籍不会上传</p>
+    </section>
+  </div>
+  <dialog id="gallery" aria-labelledby="editorTitle">
+    <div class="editorTop">
+      <div><h2 id="editorTitle">逐图设置</h2><p id="bookName"></p></div>
+      <button id="done" class="primary">完成</button>
+    </div>
+    <div class="bulk">
+      <select id="bulkMode" aria-label="批量处理方式"></select>
+      <button id="applyBook" class="link">应用到本书全部插图</button>
+    </div>
+    <p class="hint">点缩略图对比效果。修改仅对本书生效，受保护的图片会跳过。</p>
+    <div id="galleryGrid"></div>
+    <div class="editorPager"><button id="backPage" class="link">上一页</button><span id="galleryPage"></span><button id="nextPage" class="link">下一页</button></div>
+  </dialog>
+  <section id="guide">
+    <h2>使用说明</h2>
+    <details><summary>如何把优化后的书放到阅读器？</summary>
+      <p>选书后调整图片质量，拖动预览分隔线查看效果。点「开始优化」，下载新文件，再通过 USB 或设备的文件传输页导入。原书不会被改动。</p></details>
+    <details><summary>会改动哪些内容？</summary>
+      <p>工具会将可处理的 JPEG、PNG、GIF、WebP 和 BMP 插图转为 JPEG，并更新图片引用、简化单图 SVG 包装。预览只展示插图，不模拟真机刷新。GIF 只取静态画面。以文字为主的书可能不会变小。</p></details>
+    <details><summary>支持哪些文件？</summary>
+      <p>支持未加密的单版本 EPUB，每批最多 20 本、合计 200 MB，每本不超过 120 MB，解包后不超过 320 MB，单项资源不超过 48 MB。大图书建议在电脑上逐本处理。关闭页面后需重新选书。</p></details>
+  </section>
+</main>
+<footer class="wrap"><span>© Ricky AI Studio</span><a href="../tools/licenses.txt">开源许可</a></footer>
+</body>
+</html>

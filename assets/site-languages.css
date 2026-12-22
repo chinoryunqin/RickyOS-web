@@ -256,3 +256,30 @@
     padding: 0;
   }
 }
+
+/* Compact the secondary links before the primary actions. */
+@media (max-width: 900px) {
+  .h-header .h-nav > .site-reddit {display:none}
+}
+@media (max-width: 810px) {
+  .h-header .h-nav > a[href$="27.html"] {display:none}
+}
+@media (max-width: 710px) {
+  .h-header .h-nav > a[href$="verse.html"] {display:none}
+}
+@media (max-width: 640px) {
+  .h-header .h-nav > a.tool-link,
+  .h-header .h-nav > a.site-language { display:inline-flex; align-items:center; min-height:34px }
+  .h-header .h-nav {gap:10px}
+  .h-header .wrap {gap:8px}
+}
+@media (max-width: 460px) {
+  .h-header .h-brand {font-size:11px; letter-spacing:.08em}
+  .h-header .h-nav {gap:8px}
+  .h-header .h-nav > a {font-size:11px}
+  .h-header .h-nav > .h-cta {padding:5px 8px}
+}
+@media (max-width: 380px) {
+  .h-header .wrap {height:auto; flex-direction:column; padding:8px 0; gap:4px}
+  .h-header .h-nav {gap:16px}
+}
