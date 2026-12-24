@@ -49,16 +49,16 @@
       ]
     },
     {
-      "version": "1.3.20",
+      "version": "1.3.21",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "plus-install",
       "board": "metalio-plus-s31",
       "chipId": 32,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-Plus-1.3.20.bin",
-      "bytes": 6485424,
-      "sha256": "4b89dbdc809aa72cce96c031eb2e890a7fdf678fd6cc9f70d0207eede09ef330",
+      "file": "firmware/RickyOS-Plus-1.3.21.bin",
+      "bytes": 6490352,
+      "sha256": "7a6f087fd58de97297dfd4eab1c7c0ac270313b388bc76ff2e66d2d65203648b",
       "bootloader": {
         "offset": 8192,
         "file": "firmware/RickyOS-Plus-1.2.3-bootloader.bin",
@@ -72,21 +72,17 @@
         "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
       },
       "notes": [
-        "新增 2026 阅读年报，在「阅读统计」生成后用手机扫码查看。",
-        "可保存并分享专属年度藏书票。",
-        "竖排和古籍模式支持章节标题样式，预览同步显示。",
-        "优化竖排标点间距。",
-        "优化离线朗读，减少内存不足导致的启动失败。",
-        "改善 EPUB 离线朗读跨页断句和翻页同步。"
+        "支持在正文或听书菜单中播放 EPUB 内嵌音频。",
+        "可在正文中暂停、继续播放或拖动进度条。"
       ],
       "pdfAssets": {
-        "file": "firmware/RickyOS-Plus-1.3.20-pdf-assets.bin",
+        "file": "firmware/RickyOS-Plus-1.3.21-pdf-assets.bin",
         "bytes": 2622214,
         "sha256": "6c0bc252102b1dd8151451532e849f4a4cee573547fd0c942f3a611ff9a6a321",
         "offset": 13172736
       },
       "pdfDownload": {
-        "file": "firmware/RickyOS-Plus-1.3.20-pdf-only.bin",
+        "file": "firmware/RickyOS-Plus-1.3.21-pdf-only.bin",
         "bytes": 1449062,
         "sha256": "6334f96e860b3f9de77f36061dd0d2acd6463af6b9873cf51a12ec33b9727c16"
       }
