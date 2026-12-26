@@ -49,16 +49,16 @@
       ]
     },
     {
-      "version": "1.3.21",
+      "version": "1.3.22",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "plus-install",
       "board": "metalio-plus-s31",
       "chipId": 32,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-Plus-1.3.21.bin",
-      "bytes": 6490352,
-      "sha256": "7a6f087fd58de97297dfd4eab1c7c0ac270313b388bc76ff2e66d2d65203648b",
+      "file": "firmware/RickyOS-Plus-1.3.22.bin",
+      "bytes": 6500656,
+      "sha256": "69cdd9f5d9ae952de6c1f364e6221f0fb565b490ef3694686250e7d6f7e4d0e1",
       "bootloader": {
         "offset": 8192,
         "file": "firmware/RickyOS-Plus-1.2.3-bootloader.bin",
@@ -72,17 +72,18 @@
         "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
       },
       "notes": [
-        "支持在正文或听书菜单中播放 EPUB 内嵌音频。",
-        "可在正文中暂停、继续播放或拖动进度条。"
+        "阅读进度支持按本章页码跳转，可快捷选页、拖动滑杆或逐页微调。",
+        "应用列表和商城中的部分应用名称可随系统语言切换。",
+        "修复部分章节过长或脚注链接过多的 AZW3 电子书无法打开的问题。"
       ],
       "pdfAssets": {
-        "file": "firmware/RickyOS-Plus-1.3.21-pdf-assets.bin",
+        "file": "firmware/RickyOS-Plus-1.3.22-pdf-assets.bin",
         "bytes": 2622214,
         "sha256": "6c0bc252102b1dd8151451532e849f4a4cee573547fd0c942f3a611ff9a6a321",
         "offset": 13172736
       },
       "pdfDownload": {
-        "file": "firmware/RickyOS-Plus-1.3.21-pdf-only.bin",
+        "file": "firmware/RickyOS-Plus-1.3.22-pdf-only.bin",
         "bytes": 1449062,
         "sha256": "6334f96e860b3f9de77f36061dd0d2acd6463af6b9873cf51a12ec33b9727c16"
       }
