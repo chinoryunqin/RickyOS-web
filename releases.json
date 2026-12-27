@@ -3,16 +3,16 @@
   "product": "RickyOS",
   "releases": [
     {
-      "version": "1.2.43",
+      "version": "1.3.0",
       "approved": true,
       "hardwareAccepted": true,
       "mode": "auto-install",
       "board": "readpico",
       "chipId": 9,
       "flashBytes": 16777216,
-      "file": "firmware/RickyOS-1.2.43.bin",
-      "bytes": 5627776,
-      "sha256": "4f48b4241ebcff38922eadaf18560e52fa7f0632a0a7c4cd19b807a13679f784",
+      "file": "firmware/RickyOS-1.3.0.bin",
+      "bytes": 5894896,
+      "sha256": "cd69fde6f7c047b7f89ee0da4b5e5577ee983aeb61e09210285f2f809953137e",
       "fullInstall": {
         "approved": true,
         "hardwareAccepted": true,
@@ -45,7 +45,14 @@
         ]
       },
       "notes": [
-        "新增 2026 阅读年报，在阅读统计中生成，手机扫码查看。"
+        "全新首页和应用界面，优化标签页切换，减少清屏闪动。",
+        "桌面默认使用疏波点，首页天气默认开启，联网后按 IP 定位。",
+        "新增应用中心，可安装番茄时钟、数独和汪仔快报。",
+        "优化控制中心，支持快捷管理 Wi-Fi 和蓝牙。",
+        "新增章节内跳页和按全书百分比跳转，优化连续翻页响应。",
+        "优化横竖排章节标题、标点和注释显示。",
+        "支持长按放大、旋转和拖动 EPUB 插图。",
+        "优化 AZW3 导入，支持 XTC、XTCH 和 XTCZ 漫画。"
       ]
     },
     {
