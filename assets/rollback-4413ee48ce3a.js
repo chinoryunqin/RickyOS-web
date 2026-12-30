@@ -52,6 +52,13 @@ export function versionPicker(refresh) {
         .filter(r => r.board === release.board && r.chipId === release.chipId &&
           r.flashBytes === release.flashBytes && compare(r, release) < 0)
         .sort((a, b) => compare(b, a)) : [];
+      // Plus uses the bridge in previous.json as its default rollback.
+      // Keep newer archived releases available in descending order.
+      if (release?.board === "metalio-plus-s31" && options.length > 1) {
+        const bridge = catalog.get(release.board)?.[0];
+        const index = options.indexOf(bridge);
+        if (index > 0) options.unshift(...options.splice(index, 1));
+      }
       select.replaceChildren(placeholder, ...options.map(r => new Option(r.version, r.version)));
       group.hidden = !options.length;
       select.hidden = options.length < 2;
